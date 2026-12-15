@@ -5,6 +5,7 @@
 
 import d3Tip from 'd3-tip';
 import {pie, arc, select } from 'd3';
+import {formatTooltipHtml} from './tooltip';
 
 looker.plugins.visualizations.add({
     //plot and series (colors)
@@ -320,9 +321,7 @@ looker.plugins.visualizations.add({
       let _tip = d3Tip()
         .attr('class', 'd3-tip')
         .offset([0, 0])
-        .html(function(d, data) {
-           return data.data.label + ": <span style='color:orangered'>" + data.data.rendered + "</span>";
-        });
+        .html(formatTooltipHtml);
   
       let _arc = arc()
         .innerRadius(innerRadius)

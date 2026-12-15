@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.1](https://github.com/looker-open-source/viz-aster-marketplace/compare/v1.1.0...v1.1.1) (2026-12-15)
+
+
+### Bug Fixes
+
+* standardize slice tooltip text formatting ([#45](https://github.com/looker-open-source/viz-aster-marketplace/issues/45)) ([bcb34fb](https://github.com/looker-open-source/viz-aster-marketplace/commit/bcb34fbf73630e442c6f855e1f853c4e756d7664))
+
 ## [1.1.0](https://github.com/looker-open-source/viz-aster-marketplace/compare/v1.0.2...v1.1.0) (2026-10-27)
 
 
